@@ -27,4 +27,7 @@ Recommends crops from soil nutrients, pH and climate, trained on 7,950 records a
 - Building more applied AI/ML and full-stack projects
 - Looking for internship opportunities in AI/ML and software development
 
-<!-- Add your contact links here, e.g. LinkedIn and email -->
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jabezlin-sam-0802443b9/)
+[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:sjabezlin@gmail.com)
