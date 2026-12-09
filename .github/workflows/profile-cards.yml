@@ -1,0 +1,48 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # daily, 07:47 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install fonttools pillow
+
+      - name: Render cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python profile/render.py
+
+      - name: Commit cards if they changed
+        run: |
+          git add profile/cards profile/data.json profile/avatar_cache.png
+          if git diff --cached --quiet -- profile/cards; then
+            echo "Cards unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile cards"
+          git push

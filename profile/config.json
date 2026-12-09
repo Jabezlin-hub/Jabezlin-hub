@@ -1,0 +1,42 @@
+{
+  "username": "Jabezlin-hub",
+  "name": "Jabezlin Sam K",
+  "roles": ["AI/ML Engineer", "Full-Stack Developer", "Flutter + Supabase Builder", "Open to Internships"],
+  "location": "Chennai, India",
+  "college": "SRM IST · B.Tech CSE (AI/ML) · 2024–2028",
+  "learning": "Learning: LLM apps, RAG and MLOps",
+  "status": "Open to internships",
+  "orbit": ["python", "typescript", "flutter", "supabase", "react", "scikitlearn", "nextdotjs", "postgresql"],
+  "chat": [
+    ["Who are you?", "Jabezlin, a 3rd-year CSE (AI/ML) student at SRM IST, Chennai."],
+    ["What do you build?", "Applied ML projects and full-stack apps that real people use."],
+    ["Something you shipped?", "With my team: a Flutter + Supabase school ERP running at a real school."],
+    ["Favourite ML trick?", "Exact Shapley values, so every AgriAI recommendation explains itself."]
+  ],
+  "stack": [
+    {"title": "LANGUAGES & ML", "color": "#FF8A3D", "items": ["python", "typescript", "javascript", "dart", "openjdk", "scikitlearn", "pandas", "numpy", "scipy", "jupyter", "ollama", "streamlit"]},
+    {"title": "FRONTEND & BACKEND", "color": "#FFD45C", "items": ["react", "nextdotjs", "flutter", "tailwindcss", "vite", "nodedotjs", "express", "html5", "css", "shadcnui", "jsonwebtokens", "eslint"]},
+    {"title": "DATA, CLOUD & TOOLS", "color": "#8FD694", "items": ["supabase", "postgresql", "mysql", "cloudflare", "cloudflareworkers", "git", "github", "githubactions", "android", "google", "npm", "bun"]}
+  ],
+  "projects": [
+    {"name": "Agri-Ai", "visibility": "Public", "url": "https://github.com/Jabezlin-hub/Agri-Ai", "lang": "Python",
+     "desc": "ML crop recommender for 64 crops: a stacking ensemble with exact Shapley explanations and a soil-fix advisor.",
+     "tech": ["python", "scikitlearn", "pandas", "streamlit"]},
+    {"name": "srm-admission-ai-chatbot", "visibility": "Public", "url": "https://github.com/Jabezlin-hub/srm-admission-ai-chatbot", "lang": "TypeScript",
+     "desc": "Admission assistant for SRM IST that answers with Llama 3 via Ollama, grounded in live MySQL data.",
+     "tech": ["nextdotjs", "express", "mysql", "ollama"]},
+    {"name": "Balamandir-School-Management-System", "visibility": "Private", "url": "", "lang": "Dart",
+     "desc": "Team project: a school ERP in production. Fees, exams, QR attendance; Android, Windows and web.",
+     "tech": ["flutter", "dart", "supabase", "cloudflare"]},
+    {"name": "Unifyed", "visibility": "Public", "url": "https://github.com/Jabezlin-hub/Unifyed", "lang": "TypeScript",
+     "desc": "My first project: a chat platform for SRM students with sign-in, rooms and profiles on Supabase.",
+     "tech": ["react", "typescript", "supabase", "tailwindcss"]}
+  ],
+  "links": [
+    {"label": "Email", "icon": "gmail", "url": "mailto:sjabezlin@gmail.com"},
+    {"label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/jabezlin-sam-0802443b9/"},
+    {"label": "GitHub", "icon": "github", "url": "https://github.com/Jabezlin-hub"}
+  ],
+  "coding": [],
+  "footer": "Thanks for stopping by - let's build something that scales."
+}
