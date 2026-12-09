@@ -1,39 +1,27 @@
 {
- "source": "snapshot",
- "fetched_at": "2026-12-09T15:15:00Z",
+ "source": "live",
+ "fetched_at": "2026-12-09T15:29:41Z",
  "login": "Jabezlin-hub",
  "name": "Jabezlin Sam K",
  "followers": 0,
- "following": 0,
- "public_repos": 7,
+ "public_repos": 6,
  "created_at": "2026-04-19T14:59:07Z",
  "stars": 0,
- "commits": 7,
+ "commits": 8,
  "prs": 4,
  "issues": 0,
- "contributed_to": 1,
- "total_contributions": 20,
+ "contributed_to": 0,
+ "total_contributions": 17,
  "languages": {
-  "TypeScript": 108871,
-  "Python": 93129,
-  "JavaScript": 23431,
-  "Batchfile": 3000,
-  "CSS": 1800,
+  "TypeScript": 307465,
+  "JavaScript": 24277,
+  "HTML": 1532,
+  "CSS": 4743,
+  "PLpgSQL": 3581,
   "Java": 850,
-  "HTML": 379
+  "Python": 165100,
+  "Batchfile": 3000
  },
- "achievements": [
-  {
-   "slug": "pull-shark",
-   "name": "Pull Shark",
-   "tier": 1
-  },
-  {
-   "slug": "yolo",
-   "name": "YOLO",
-   "tier": 1
-  }
- ],
  "days": [
   {
    "date": "2025-12-07",
@@ -1505,7 +1493,20 @@
   },
   {
    "date": "2026-12-09",
-   "count": 9
+   "count": 6
+  }
+ ],
+ "avatar_url": "https://avatars.githubusercontent.com/u/277491067?v=4",
+ "achievements": [
+  {
+   "slug": "pull-shark",
+   "name": "Pull Shark",
+   "tier": 1
+  },
+  {
+   "slug": "yolo",
+   "name": "YOLO",
+   "tier": 1
   }
  ]
 }
