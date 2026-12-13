@@ -1,6 +1,6 @@
 {
  "source": "live",
- "fetched_at": "2026-12-12T16:57:58Z",
+ "fetched_at": "2026-12-13T16:04:48Z",
  "login": "Jabezlin-hub",
  "name": "Jabezlin Sam K",
  "followers": 0,
@@ -23,34 +23,6 @@
   "Batchfile": 3000
  },
  "days": [
-  {
-   "date": "2025-12-07",
-   "count": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 0
-  },
-  {
-   "date": "2025-12-09",
-   "count": 0
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0
-  },
-  {
-   "date": "2025-12-11",
-   "count": 0
-  },
-  {
-   "date": "2025-12-12",
-   "count": 0
-  },
-  {
-   "date": "2025-12-13",
-   "count": 0
-  },
   {
    "date": "2025-12-14",
    "count": 0
@@ -1505,6 +1477,10 @@
   },
   {
    "date": "2026-12-12",
+   "count": 0
+  },
+  {
+   "date": "2026-12-13",
    "count": 0
   }
  ],
